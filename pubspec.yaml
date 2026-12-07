@@ -1,0 +1,19 @@
+name: khatma_planner
+description: A Quran khatma planner that turns 604 pages into a daily target and tells you honestly whether you are ahead or behind.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.9.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  shared_preferences: ^2.3.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
