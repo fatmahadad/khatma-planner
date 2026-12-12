@@ -1,5 +1,7 @@
 # Khatma — ختمة
 
+![khatma-planner screenshot](screenshot.png)
+
 A planner for reading the whole Quran over a set number of days that tells you honestly whether you are ahead or behind.
 
 - **Tech:** Flutter, Dart, shared_preferences
